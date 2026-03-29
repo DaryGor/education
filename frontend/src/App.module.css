@@ -1,0 +1,82 @@
+.main {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f8f7f2, #e8f0ff);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  padding: 24px;
+}
+
+.card {
+  width: min(860px, 100%);
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+}
+
+.title {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  margin-bottom: 8px;
+}
+
+.text {
+  line-height: 1.45;
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.textarea {
+  width: 100%;
+  border: 1px solid #c9d1e0;
+  border-radius: 10px;
+  padding: 10px;
+  font: inherit;
+  resize: vertical;
+}
+
+.button {
+  width: fit-content;
+  background-color: #1f4fd6;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.error {
+  color: #b00020;
+}
+
+.answerBox {
+  margin-top: 20px;
+  border-top: 1px solid #e4e7ef;
+  padding-top: 16px;
+}
+
+.source {
+  background: #f7f9ff;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+.sourceSnippet {
+  margin-bottom: 0;
+}
